@@ -16,7 +16,7 @@ function App() {
     <div>
 
     <div className="container">
-    <h1>MY {activities.length} TOP ACTIVITIES TO TRY</h1>
+    <h1>MY {activities.length} BUCKET ACTIVITIES TO TRY</h1>
     </div>
 
     {activities.map((activity => {
